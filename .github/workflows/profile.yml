@@ -13,7 +13,7 @@ jobs:
     steps:
       - uses: Platane/snk/svg-only@v3
         with:
-          github_user_name: gana034
+          github_user_name: ganeshthatineni
           outputs: dist/snake.svg
       - uses: actions/upload-artifact@v4
         with:
@@ -48,7 +48,7 @@ jobs:
               left, right = '<!-- '+key+' -->', '<!-- /'+key+' -->'
               assert text.count(left)==text.count(right)==1
               text = text.split(left)[0]+left+'\n'+body+'\n'+right+text.split(right)[1]
-          u=api('users/gana034')
+          u=api('users/ganeshthatineni')
           section('stats',f"""## 📊 GitHub at a glance
 
           | Public repositories | Followers | Joined GitHub |
@@ -56,10 +56,10 @@ jobs:
           | {u['public_repos']} | {u['followers']} | {u['created_at'][:4]} |
           """)
           rows=[]
-          for e in api('users/gana034/events/public?per_page=100'):
+          for e in api('users/ganeshthatineni/events/public?per_page=100'):
               repo=e['repo']['name']
               sha=e['payload'].get('head','')
-              if e['type']=='PushEvent' and repo!='gana034/gana034' and re.fullmatch(r'[\w.-]+/[\w.-]+',repo) and re.fullmatch('[0-9a-f]{40}',sha):
+              if e['type']=='PushEvent' and repo!='ganeshthatineni/ganeshthatineni' and re.fullmatch(r'[\w.-]+/[\w.-]+',repo) and re.fullmatch('[0-9a-f]{40}',sha):
                   rows.append(f"- {e['created_at'][:10]} · [{repo} · {sha[:7]}](https://github.com/{repo}/commit/{sha})")
               if len(rows)==4: break
           body='## 📝 Recent public pushes\n\n'+'\n'.join(rows)+'\n' if rows else ''
