@@ -19,6 +19,12 @@ I test web and mobile workflows at Kootami. I like turning a vague report like �
 | 🇩🇪 **Outside work** | Learning German. I reached a 600-day streak on Duolingo. |
 
 <!-- stats -->
+## 📊 GitHub at a glance
+
+| Public repositories | Followers | Joined GitHub |
+|:---:|:---:|:---:|
+| 7 | 0 | 2023 |
+
 <!-- /stats -->
 
 ## 🚀 Featured projects
@@ -42,4 +48,13 @@ A small web project with a useful testing challenge. What happens if someone pre
 I also use SQL for data checks, Power BI for dashboards and Jupyter notebooks for machine learning experiments.
 
 <!-- activity -->
+## 📝 Recent public pushes
+
+- 2026-12-17 · [gana034/Ganesh-Portfolio · 8035bea](https://github.com/gana034/Ganesh-Portfolio/commit/8035bea3e18a719b48ccf8d5ed18f899342bc51e)
+- 2026-12-17 · [gana034/Ganesh-Portfolio · 4006061](https://github.com/gana034/Ganesh-Portfolio/commit/400606108b8b8d1a3cccf3d6e48046c9d724b83b)
+
+## 🐍 Contribution snake
+
+![My GitHub contribution graph](generated/snake.svg)
+
 <!-- /activity -->
