@@ -1,0 +1,75 @@
+name: Refresh GitHub profile
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '21 3 * * *'
+  push:
+    paths: ['.github/workflows/profile.yml']
+permissions:
+  contents: read
+jobs:
+  animation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: gana034
+          outputs: dist/snake.svg
+      - uses: actions/upload-artifact@v4
+        with:
+          name: snake
+          path: dist/snake.svg
+  refresh:
+    needs: animation
+    if: always() && !cancelled()
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        if: needs.animation.result == 'success'
+        with:
+          name: snake
+          path: generated
+      - name: Refresh public activity
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re, json, subprocess
+          def api(path):
+              return json.loads(subprocess.check_output(['gh','api',path]))
+          path = Path('README.md')
+          text = path.read_text()
+          def section(key, body):
+              global text
+              left, right = '<!-- '+key+' -->', '<!-- /'+key+' -->'
+              assert text.count(left)==text.count(right)==1
+              text = text.split(left)[0]+left+'\n'+body+'\n'+right+text.split(right)[1]
+          u=api('users/gana034')
+          section('stats',f"""## 📊 GitHub at a glance
+
+          | Public repositories | Followers | Joined GitHub |
+          |:---:|:---:|:---:|
+          | {u['public_repos']} | {u['followers']} | {u['created_at'][:4]} |
+          """)
+          rows=[]
+          for e in api('users/gana034/events/public?per_page=100'):
+              repo=e['repo']['name']
+              sha=e['payload'].get('head','')
+              if e['type']=='PushEvent' and repo!='gana034/gana034' and re.fullmatch(r'[\w.-]+/[\w.-]+',repo) and re.fullmatch('[0-9a-f]{40}',sha):
+                  rows.append(f"- {e['created_at'][:10]} · [{repo} · {sha[:7]}](https://github.com/{repo}/commit/{sha})")
+              if len(rows)==4: break
+          body='## 📝 Recent public pushes\n\n'+'\n'.join(rows)+'\n' if rows else ''
+          if Path('generated/snake.svg').is_file():
+              body+='\n## 🐍 Contribution snake\n\n![My GitHub contribution graph](generated/snake.svg)\n'
+          section('activity',body)
+          path.write_text(text)
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md
+          if test -f generated/snake.svg; then git add generated/snake.svg; fi
+          git diff --cached --quiet || (git commit -m 'Refresh public profile activity' && git push)
