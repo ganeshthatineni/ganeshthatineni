@@ -23,7 +23,7 @@ I test web and mobile workflows at Kootami. I like turning a vague report like â
 
 | Public repositories | Followers | Joined GitHub |
 |:---:|:---:|:---:|
-| 7 | 0 | 2023 |
+| 11 | 0 | 2023 |
 
 <!-- /stats -->
 
