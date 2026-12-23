@@ -28,7 +28,45 @@ I test web and mobile workflows at Kootami. I like turning a vague report like �
 <!-- /stats -->
 
 ## 🚀 Featured projects
+### 🎭 [Playwright Test Automation](https://github.com/ganeshthatineni/Playwright-Automation)
 
+[![Playwright Tests](https://github.com/ganeshthatineni/Playwright-Automation/actions/workflows/tests.yml/badge.svg)](https://github.com/ganeshthatineni/Playwright-Automation/actions)
+
+Automated 10 browser tests covering portfolio functionality, mobile navigation, chatbot responses and regression scenarios.
+
+**Technologies:** Python · Playwright · Chromium · GitHub Actions
+
+---
+
+### 🌐 [REST API Testing](https://github.com/ganeshthatineni/API-Testing-Postman)
+
+[![API Tests](https://github.com/ganeshthatineni/API-Testing-Postman/actions/workflows/api-tests.yml/badge.svg)](https://github.com/ganeshthatineni/API-Testing-Postman/actions)
+
+Built an API testing suite with 14 requests and 42 assertions covering registration workflows, negative scenarios, response validation and request chaining.
+
+**Technologies:** Postman · Newman · JavaScript · GitHub Actions
+
+---
+
+### 🗄️ [SQL Database Testing](https://github.com/ganeshthatineni/SQL-Database-Testing)
+
+Developed automated database checks for data integrity, duplicate records, payment validation and regression testing.
+
+**Technologies:** SQL · SQLite · Python · GitHub Actions
+
+[View automated test results](https://github.com/ganeshthatineni/SQL-Database-Testing/actions)
+
+---
+
+### 🧪 [Manual Testing Portfolio](https://github.com/ganeshthatineni/Manual-Testing-Portfolio)
+
+Designed 12 manual test cases covering functional and regression scenarios. Identified and documented a chatbot defect that confused programming languages with spoken languages.
+
+**Skills:** Test Case Design · Defect Reporting · Functional Testing · Regression Testing
+
+[View Test Cases](https://github.com/ganeshthatineni/Manual-Testing-Portfolio/blob/main/test-cases.csv) · [View Defect Report](https://github.com/ganeshthatineni/Manual-Testing-Portfolio/blob/main/QA-01.md)
+
+---
 ### [Personal portfolio and G-One](https://ganeshthatineni.github.io/Ganesh-Portfolio/) · [Source code](https://github.com/ganeshthatineni/Ganesh-Portfolio)
 
 My portfolio includes a chat and voice guide called G-One. Try asking **“How much experience does Ganesh have?”** I tested whether the answer distinguishes full-time QA work from internships and earlier client work.
