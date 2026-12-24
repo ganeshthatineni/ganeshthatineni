@@ -88,8 +88,10 @@ I also use SQL for data checks, Power BI for dashboards and Jupyter notebooks fo
 <!-- activity -->
 ## 📝 Recent public pushes
 
-- 2026-12-17 · [ganeshthatineni/Ganesh-Portfolio · 8035bea](https://github.com/ganeshthatineni/Ganesh-Portfolio/commit/8035bea3e18a719b48ccf8d5ed18f899342bc51e)
-- 2026-12-17 · [ganeshthatineni/Ganesh-Portfolio · 4006061](https://github.com/ganeshthatineni/Ganesh-Portfolio/commit/400606108b8b8d1a3cccf3d6e48046c9d724b83b)
+- 2026-12-23 · [ganeshthatineni/Ganesh-Portfolio · 84dcc26](https://github.com/ganeshthatineni/Ganesh-Portfolio/commit/84dcc269df2c9bab84faf2fb82a9b808d035e994)
+- 2026-12-23 · [ganeshthatineni/Ganesh-Portfolio · 15ef05d](https://github.com/ganeshthatineni/Ganesh-Portfolio/commit/15ef05d29728274a1d1e5b402211c24e4e6d8a21)
+- 2026-12-23 · [ganeshthatineni/Ganesh-Portfolio · 0224877](https://github.com/ganeshthatineni/Ganesh-Portfolio/commit/0224877b4243a62c8ab74ce84df3f271c9f21b7b)
+- 2026-12-23 · [ganeshthatineni/API-Testing-Postman · d2a6483](https://github.com/ganeshthatineni/API-Testing-Postman/commit/d2a64831b165708de0488643d96f5ff42b5b03f9)
 
 ## 🐍 Contribution snake
 
